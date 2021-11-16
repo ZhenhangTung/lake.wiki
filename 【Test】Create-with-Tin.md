@@ -50,7 +50,7 @@
      <div><img src="https://user-images.githubusercontent.com/8170159/141929299-2e640898-f421-41a0-a5ef-6c2a412e3973.png" width="800px"></div><br>
    * 2.3 保存密码，点击确定，点击应用操作栏按钮，启动或重启应用
      <div><img src="https://user-images.githubusercontent.com/8170159/141929346-6fecd175-302e-44b1-82e9-f3e3eb6982ae.png" width="800px"></div><br>
-     <div><img src="https://user-images.githubusercontent.com/8170159/141934103-7473544c-f2bd-440c-a33d-6a9333495361.png" width="800px"></div><br>
+     <div><img src="https://user-images.githubusercontent.com/8170159/141956129-9358b555-f0ad-48b2-b20b-2b1864e50538.png" width="800px"></div><br>
 
 ## 3. 通过 config-ui 配置 Dev Lake 数据源
    * 3.1 在应用已启动状态下，点击 config-ui 右侧的链接

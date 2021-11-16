@@ -60,7 +60,7 @@
      <div><img src="https://user-images.githubusercontent.com/8170159/141952996-113fdc5f-6417-47cd-958b-841fda48b2d6.png" width="400px"></div><br>
      <div><img src="https://user-images.githubusercontent.com/14050754/141823909-1a85390a-fc6f-4d46-a7c1-fc7b8ac9d724.png" width="800px"></div><br>
 
-   * 3.3 添加数据源。目前支持 4 种DevOps工具：
+* 3.3 添加数据源。目前支持 4 种DevOps工具：
     * [Collect Github data](https://github.com/merico-dev/lake/blob/main/plugins/github/README.md)
     * [Collect Gitlab data](https://github.com/merico-dev/lake/blob/main/plugins/gitlab/README.md)
     * [Collect Jenkins data](https://github.com/merico-dev/lake/blob/main/plugins/jenkins/README.md)
